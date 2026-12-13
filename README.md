@@ -8,7 +8,7 @@
 <p align="center">
   <a href="https://www.linkedin.com/in/shaibuibrahim/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-Follow-0a9396?style=for-the-badge&logo=linkedin&logoColor=white"></a>
   <a href="https://orcid.org/0009-0009-5942-9702"><img alt="ORCID" src="https://img.shields.io/badge/ORCID-0009--0009--5942--9702-0a9396?style=for-the-badge&logo=orcid&logoColor=white"></a>
-  <a href="https://shailearning.com"><img alt="Tutorials" src="https://img.shields.io/badge/Tutorials-ShaiLearning.com-0a9396?style=for-the-badge"></a>
+    <a href="https://shailearning.com/category/power-engineering-software/grid-screening-tools/"><img alt="Tool tutorials on ShaiLearning" src="https://img.shields.io/badge/Tutorials-Grid%20Screening%20Tools-0a9396?style=for-the-badge"></a>
 </p>
 
 <p align="center">
@@ -40,7 +40,8 @@ Each tool has a browser demo, a `pip` install, a printable report and a citable 
 **Quick start** (any tool, Python 3 required):
 
 ```bash
-pip install scr-screen        # or ibr-faultscreen, largeload-screen, hostcap-screen, freqresponse-screen
+pip install scr-screen
+# Other tools: ibr-faultscreen, largeload-screen, hostcap-screen, freqresponse-screen
 ```
 
 > These are screening tools. They help you decide where to look first. They do not replace interconnection or planning studies and are not proof of compliance with any standard.
